@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://winterclass.cn/sitemap.xml

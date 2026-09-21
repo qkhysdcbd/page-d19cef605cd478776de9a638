@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "8912faed8f9e2f429ecebc90",
+  "owner": "qkhysdcbd",
+  "repo": "page-d19cef605cd478776de9a638",
+  "title": "梦兰网络",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "d19cef605cd478776de9a638",
+      "a": "梦兰网络",
+      "b": "稳定全球clash加速器",
+      "entity": "梦兰网络",
+      "brand": "梦兰网络",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "7b316749468479c77737cb18b9b8315e02eb37463b781b107e9d5c321608b5af",
+      "content": {
+        "primary_entity": "梦兰网络",
+        "keyword1": "梦兰网络",
+        "keyword2": "稳定全球clash加速器",
+        "content": {
+          "AI_CLIENTS_INTRO": "按设备系统选择 Clash 客户端，Windows、macOS、Android、iOS 都有对应版本，导入订阅后即可使用。",
+          "AI_CLIENTS_TITLE": "按设备选客户端",
+          "AI_CLOSING_TEXT": "选好套餐，下载对应客户端，导入订阅即可开始使用。",
+          "AI_CLOSING_TITLE": "三步开启梦兰网络",
+          "AI_DESCRIPTION": "，梦兰网络提供基础版、旗舰版和团队版三档套餐，分别对应 100GB、300GB 和 1000GB 月流量，支持 3 台、5 台和 20 台设备同时在线。旗舰版配 IPLC 专线游戏加速优化，团队版提供 VIP 专属高带宽节点与企业定制路由，适合不同规模的设备使用场景。",
+          "AI_FEATURES_INTRO": "从套餐流量、设备数量和订阅周期三个维度挑选合适的方案。",
+          "AI_FEATURES_TITLE": "套餐选择要点",
+          "AI_FEATURE_TEXT_1": "基础版月付 ¥15 含 100GB，旗舰版 ¥35 含 300GB，团队版 ¥85 含 1000GB，按年付分别低至 ¥150、¥350、¥850。",
+          "AI_FEATURE_TEXT_2": "基础版支持 3 台设备，旗舰版 5 台，团队版 20 台；多设备家庭或小型团队可优先考虑后两档。",
+          "AI_FEATURE_TEXT_3": "年付套餐折算后每月更省，适合长期使用；月付则便于短期体验和灵活调整。",
+          "AI_FEATURE_TITLE_1": "按流量选档",
+          "AI_FEATURE_TITLE_2": "按设备数选档",
+          "AI_FEATURE_TITLE_3": "按月付或年付",
+          "AI_GUIDE_INTRO": "从选套餐到完成配置，三步即可在客户端使用梦兰网络。",
+          "AI_GUIDE_TITLE": "使用步骤",
+          "AI_HERO_INTRO": "梦兰网络为 Clash 用户提供多档海外加速套餐，覆盖 Windows、macOS、Android 和 iOS 客户端。基础版 ¥15 月起，旗舰版与团队版分别面向多设备与高流量场景，年付价格更低。",
+          "AI_HERO_SUBTITLE": "多档套餐匹配不同设备",
+          "AI_HIGHLIGHT_1": "三档套餐覆盖 100GB 至 1000GB",
+          "AI_HIGHLIGHT_2": "支持 3 至 20 台设备同时在线",
+          "AI_HIGHLIGHT_3": "年付价格更省，长期使用更划算",
+          "AI_PLANS_INTRO": "基础版 ¥15/月含 100GB 和 3 台设备，旗舰版 ¥35/月含 300GB、5 台设备和 IPLC 专线，团队版 ¥85/月含 1000GB、20 台设备和 VIP 节点。按年付分别仅需 ¥150、¥350、¥850。",
+          "AI_PLANS_TITLE": "对比三档套餐",
+          "AI_STEP_TEXT_1": "根据日常流量和设备数量选择基础版、旗舰版或团队版，月付体验或年付更省。",
+          "AI_STEP_TEXT_2": "查看所选套餐支持的设备数量、流量额度和节点类型，确认是否满足使用需求。",
+          "AI_STEP_TEXT_3": "在 Clash 客户端中按对应文档导入订阅，完成配置后即可连接使用。",
+          "AI_STEP_TITLE_1": "选择套餐",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_VISUAL_TITLE": "梦兰网络套餐一览",
+          "AI_FAQ_ANSWER_1": "基础版适合个人日常浏览与轻度流媒体，每月 100GB 流量、支持 3 台设备；若需要更多流量和专线优化，可选择旗舰版。",
+          "AI_FAQ_ANSWER_2": "在套餐有效期内，设备数量按所选档位计算：基础版 3 台、旗舰版 5 台、团队版 20 台。超出时可升级套餐或减少同时在线设备。",
+          "AI_FAQ_ANSWER_3": "月付适合短期试用，年付价格更低。基础版年付 ¥150，旗舰版年付 ¥350，团队版年付 ¥850，长期使用可按年支付节省费用。",
+          "AI_FAQ_ANSWER_4": "先确认设备系统，再选择对应客户端，将订阅链接导入客户端后更新节点并连接。不同客户端的导入方式可参考各自文档说明。",
+          "AI_FAQ_ANSWER_5": "旗舰版面向对延迟敏感的场景，提供 IPLC 专线游戏加速优化；团队版提供 VIP 专属高带宽节点，可按团队网络环境选择。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "基础版和旗舰版怎么选？",
+          "AI_FAQ_QUESTION_2": "套餐支持多少台设备同时在线？",
+          "AI_FAQ_QUESTION_3": "月付和年付有什么区别？",
+          "AI_FAQ_QUESTION_4": "如何为设备配置订阅？",
+          "AI_FAQ_QUESTION_5": "哪个套餐适合游戏或团队使用？",
+          "AI_FAQ_TITLE": "套餐常见疑问"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "winterclass.cn",
+    "host": "winterclass.cn"
+  },
+  "file_hashes": {
+    "index.html": "1f5132621afd0d125f10d10ff61afd59617f028ff2b8d7c31c50b145eb1fdccf",
+    "sitemap.xml": "312d05703766b21f15f3c795d3fb4c6c938f1dfb0651412094a29720e70fe4d3",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "8d44a057c5bb74b4fcbbc86be446e18e6652dd353f0ffcbe8d017d17d95c4746",
+    "robots.txt": "5c8771f35cf9ca9fae50435ab372b6a4570bad3996732999d0214c0fea8fe088",
+    "f04dd9a6c8f31f374741330958f11ee1.txt": "8505d24fd67f3ff7292a28ddcff4eb2be703fca4db4fa9d2b72d6bd7359cc4f7"
+  },
+  "revision": "7be9f1b784555ab13eb45bfa6c2a1f2fe8e0198ab30a0017c18011de71d4d2bb"
+}
